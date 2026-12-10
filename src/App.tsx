@@ -8,6 +8,7 @@ import Technologies from "./Technologies";
 import type { TechnologyType } from "./Type";
 
 import Footer from './Footer'
+import Loading from "./Loading";
 
 const dataPromise = async (): Promise<TechnologyType[]> => {
   const res = await fetch("/data.json");
@@ -21,7 +22,7 @@ function App() {
       
         <Navbar />
         <Banner />
-         <Suspense fallback={<div>Loading...</div>}>
+         <Suspense fallback={<Loading></Loading>}>
         <Technologies dataPromise={dataPromise()} />
          </Suspense>
         <Footer />

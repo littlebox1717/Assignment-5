@@ -13,3 +13,4 @@ const Counter = ({ visitedTechnology }: counterProp) => {
 };
 
 export default Counter;
+// counter component

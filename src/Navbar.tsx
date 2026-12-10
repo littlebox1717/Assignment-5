@@ -47,7 +47,8 @@ const Navbar = () => {
       </div>
       <div>
         {isMenuOpen && (
-          <div>
+          <div
+          >
             <ul className="md:hidden flex flex-col justify-start gap-4 text-[#334155] ">
               <li className="text-[#DB2777]"><a href="#">Home</a></li>
               <li><a href="#">Technologies</a></li>

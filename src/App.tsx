@@ -1,5 +1,5 @@
 import { Suspense } from "react";
-import "./App.css";
+
 import Navbar from "./Navbar";
 import Banner from "./Banner";
 
@@ -33,3 +33,4 @@ function App() {
 }
 
 export default App;
+//app

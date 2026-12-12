@@ -27,7 +27,7 @@ const TechnologyCard = ({
       className={`transition duration-400 hover:-translate-y-1 hover:shadow-lg`}
     >
       <div
-        className={`p-6  ${isCompleted ? "cursor-not-allowed border-2 border-pink-400 rounded-xl" : "cursor-pointer border border-[#F1F5F9] rounded-xl"}`}
+        className={`p-6  ${isCompleted ? "cursor-not-allowed border-2 border-pink-200 rounded-xl" : "cursor-pointer border border-[#F1F5F9] rounded-xl"}`}
       >
         <div className="flex justify-between my-7">
           <img
@@ -77,3 +77,4 @@ const TechnologyCard = ({
 };
 
 export default TechnologyCard;
+//updata

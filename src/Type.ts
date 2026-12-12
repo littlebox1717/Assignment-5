@@ -8,3 +8,4 @@ export interface TechnologyType {
   difficulty: string;
   badge: string;
 }
+//update

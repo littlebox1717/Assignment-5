@@ -1,7 +1,7 @@
 const Footer = () => {
   return (
     <div className="container mx-auto p-8 my-16">
-      <div className=" grid sm:grid-cols-1 md:grid-cols-12 gap-8">
+      <div className=" grid sm:grid-cols-1 md:grid-cols-12 gap-8 sm:w-3xl sm:mx-auto">
         <div className="col-span-3">
           <div className="flex justify-center lg:justify-start">
             <img
@@ -112,4 +112,4 @@ const Footer = () => {
 };
 
 export default Footer;
-//footer section
+//footer section1

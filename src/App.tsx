@@ -7,7 +7,7 @@ import { Toaster } from "react-hot-toast";
 import Technologies from "./Technologies";
 import type { TechnologyType } from "./Type";
 
-import Footer from './Footer'
+import Footer from "./Footer";
 import Loading from "./Loading";
 
 const dataPromise = async (): Promise<TechnologyType[]> => {
@@ -19,14 +19,13 @@ const dataPromise = async (): Promise<TechnologyType[]> => {
 function App() {
   return (
     <>
-      
-        <Navbar />
-        <Banner />
-         <Suspense fallback={<Loading></Loading>}>
+      <Navbar />
+      <Banner />
+      <Suspense fallback={<Loading></Loading>}>
         <Technologies dataPromise={dataPromise()} />
-         </Suspense>
-        <Footer />
-     
+      </Suspense>
+      <Footer />
+
       <Toaster />
     </>
   );

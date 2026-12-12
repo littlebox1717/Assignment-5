@@ -24,10 +24,10 @@ const TechnologyCard = ({
   return (
     <div
       onClick={handleVisited}
-      className=" transition duration-400 hover:-translate-y-1 hover:shadow-lg"
+      className={`transition duration-400 hover:-translate-y-1 hover:shadow-lg`}
     >
       <div
-        className={`p-6 border border-[#F1F5F9] rounded-xl ${isCompleted ? "cursor-not-allowed" : "cursor-pointer"}`}
+        className={`p-6  ${isCompleted ? "cursor-not-allowed border-2 border-pink-400 rounded-xl" : "cursor-pointer border border-[#F1F5F9] rounded-xl"}`}
       >
         <div className="flex justify-between my-7">
           <img
@@ -67,7 +67,7 @@ const TechnologyCard = ({
           </div>
         </div>
         <button
-          className={`text-[16px] bg-[#0A0F1D] text-white rounded-xl w-full py-2 ${isCompleted ? "cursor-not-allowed" : "cursor-pointer"}`}
+          className={` w-full py-2 font-bold ${isCompleted ? "cursor-not-allowed bg-pink-200 text-pink-700 rounded-xl" : "cursor-pointer text-[16px] bg-[#0A0F1D] text-white rounded-xl"}`}
         >
           {isCompleted ? "✓ Added to Stack" : " Add to Stack"}
         </button>

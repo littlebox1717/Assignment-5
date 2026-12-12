@@ -8,16 +8,6 @@ Users can explore technology cards, check their difficulty levels and ratings, a
 
 ---
 
-## 🌐 Live Website
-
-[Visit Dev Stack](YOUR_LIVE_WEBSITE_LINK)
-
-## 📸 Project Preview
-
-<!-- Add your project screenshot here -->
-![Dev Stack Preview](YOUR_SCREENSHOT_LINK)
-
----
 
 ## 🛠️ Technologies Used
 

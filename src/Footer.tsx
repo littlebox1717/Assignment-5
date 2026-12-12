@@ -1,3 +1,5 @@
+import logo from "./assets/logo-text.png";
+
 const Footer = () => {
   return (
     <div className="container mx-auto p-8 my-16">
@@ -5,7 +7,7 @@ const Footer = () => {
         <div className="col-span-3 md:w-full  sm:w-xl sm:mx-auto">
           <div className="flex justify-center lg:justify-start">
             <img
-              src="./src/assets/logo-text.png"
+              src={logo}
               alt="logo"
               className="object-contain mb-4 w-39"
             />

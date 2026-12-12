@@ -35,3 +35,4 @@ const Technologies = ({ dataPromise }: technologiesProps) => {
 };
 
 export default Technologies;
+//update1
